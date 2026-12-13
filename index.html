@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BriefReady | Project Brief Generator</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>BriefReady</h1>
+    <p>Turn unclear project requests into clear project briefs.</p>
+</header>
+
+<main>
+    <section class="input-card">
+        <h2>Describe Your Project</h2>
+        <p>Paste the project request you received from your client.</p>
+
+        <textarea id="projectRequest"
+            placeholder="Example: I need a modern and user-friendly website for my online shopping business..."></textarea>
+
+        <button id="generateBtn" onclick="generateBrief()">
+            Generate Project Brief
+        </button>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="resultSection" class="results" hidden>
+        <h2>Your Project Brief</h2>
+
+        <div class="result-card">
+            <h3>Original Request</h3>
+            <div id="original" contenteditable="true"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>Confirmed Requirements</h3>
+            <div id="confirmed" contenteditable="true"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>Unclear Requirements</h3>
+            <div id="unclear" contenteditable="true"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>Missing Decisions</h3>
+            <div id="missing" contenteditable="true"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>Deliverables Checklist</h3>
+            <div id="deliverables"></div>
+        </div>
+
+        <div class="result-card">
+            <h3>Questions to Ask the Client</h3>
+            <div id="questions" contenteditable="true"></div>
+        </div>
+
+        <div class="actions">
+            <button onclick="copyBrief()">Copy Brief</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>BriefReady - Make every project clear before you begin.</p>
+</footer>
+
+</body>
+</html>
