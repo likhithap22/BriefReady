@@ -23,7 +23,6 @@ It helps clients and developers understand project requirements, identify unclea
 - HTML
 - CSS
 - JavaScript
-- Regular Expressions (Regex)
 
 ## 4. System Architecture
 1. User enters a project request through the web interface.
